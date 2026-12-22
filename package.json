@@ -12,7 +12,8 @@
     "test:coverage": "vitest run --coverage",
     "cap:sync": "npx cap sync",
     "cap:open:ios": "npx cap open ios",
-    "cap:open:android": "npx cap open android"
+    "cap:open:android": "npx cap open android",
+    "ios:archive": "bash scripts/ios-archive.sh"
   },
   "dependencies": {
     "@capacitor-community/apple-sign-in": "^7.1.0",
